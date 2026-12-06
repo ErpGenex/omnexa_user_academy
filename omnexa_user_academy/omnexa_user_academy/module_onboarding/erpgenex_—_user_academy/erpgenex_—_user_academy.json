@@ -13,14 +13,23 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-04-22 04:17:23.559529",
+ "modified": "2026-12-06 15:30:27.683786",
  "modified_by": "Administrator",
  "module": "Omnexa User Academy",
  "name": "ERPGENEX \u2014 User Academy",
  "owner": "Administrator",
  "steps": [
   {
-   "step": "ERPGENEX-WS-user_academy-01-page-user_academy"
+   "step": "ERPGENEX-WS-user_academy-01-omnexa_user_assistant_guide"
+  },
+  {
+   "step": "ERPGENEX-WS-user_academy-02-page-erpgenex_user_academy"
+  },
+  {
+   "step": "ERPGENEX-WS-user_academy-03-page-ua_executive_dashboard"
+  },
+  {
+   "step": "ERPGENEX-WS-user_academy-04-page-user_academy"
   },
   {
    "step": "ERPGENEX-WS-user_academy-home"
@@ -28,5 +37,5 @@
  ],
  "subtitle": "Guided setup for this workspace.",
  "success_message": "You are ready to work in User Academy.",
- "title": "ERPGENEX \u00b7 User Academy"
+ "title": "User Academy"
 }

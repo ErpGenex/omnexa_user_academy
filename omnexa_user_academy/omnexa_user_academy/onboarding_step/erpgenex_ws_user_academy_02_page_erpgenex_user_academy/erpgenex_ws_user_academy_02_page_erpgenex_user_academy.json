@@ -1,0 +1,21 @@
+{
+ "action": "Go to Page",
+ "action_label": "Open",
+ "creation": "2026-12-05 23:16:29.547777",
+ "description": "Jump to the **ErpGenEx User Academy** page.",
+ "docstatus": 0,
+ "doctype": "Onboarding Step",
+ "idx": 0,
+ "is_complete": 0,
+ "is_single": 0,
+ "is_skipped": 0,
+ "modified": "2026-12-06 15:30:27.648774",
+ "modified_by": "Administrator",
+ "name": "ERPGENEX-WS-user_academy-02-page-erpgenex_user_academy",
+ "owner": "Administrator",
+ "path": "erpgenex-user-academy",
+ "show_form_tour": 0,
+ "show_full_form": 0,
+ "title": "Open ErpGenEx User Academy",
+ "validate_action": 1
+}
