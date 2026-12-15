@@ -4,8 +4,8 @@
  "doctype": "Page",
  "idx": 0,
  "module": "Omnexa User Academy",
- "name": "user-academy",
- "page_name": "user-academy",
+ "name": "user-academy-portal",
+ "page_name": "user-academy-portal",
  "roles": [
   {
    "doctype": "Has Role",

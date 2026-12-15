@@ -1,5 +1,5 @@
 // i18n:managed-catalog — bilingual/regional catalog; UI via ar.csv
-frappe.pages["user-academy"].on_page_load = function (wrapper) {
+frappe.pages["user-academy-portal"].on_page_load = function (wrapper) {
 	const page = frappe.ui.make_app_page({
 		parent: wrapper,
 		title: __("User Academy"),
