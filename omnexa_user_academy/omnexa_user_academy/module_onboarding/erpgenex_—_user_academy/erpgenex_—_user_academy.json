@@ -13,7 +13,7 @@
  "documentation_url": "https://frappe.io/framework",
  "idx": 0,
  "is_complete": 0,
- "modified": "2026-12-15 20:30:55.786913",
+ "modified": "2026-12-15 22:29:11.272204",
  "modified_by": "Administrator",
  "module": "Omnexa User Academy",
  "name": "ERPGENEX \u2014 User Academy",
@@ -29,7 +29,7 @@
    "step": "ERPGENEX-WS-user_academy-03-page-ua_executive_dashboard"
   },
   {
-   "step": "ERPGENEX-WS-user_academy-04-page-user_academy"
+   "step": "ERPGENEX-WS-user_academy-04-page-user_academy_portal"
   },
   {
    "step": "ERPGENEX-WS-user_academy-home"
